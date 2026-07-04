@@ -17,9 +17,16 @@
 Power BI Desktop · DAX · Моделювання даних (зіркова схема)
 
 ## Файли
+
+**Проєкт: персональні кредити банку**
 - `Bank_Personal_Loan_Modelling.csv` — банківський датасет (клієнти з персональними кредитами)
-- `Bank_Personal_Modeling_PowerBI_Project.pbix` — модель і звіт по кредитах
-- `Sales_Model_PowerBI_Project.pbix` — модель і звіт по продажах
+- `Bank_Personal_Modeling_PowerBI_Project.pbix` — модель і звіт
+
+**Проєкт: продажі**
+- `List of Orders.csv` — заголовки замовлень (ID, дата, клієнт, регіон)
+- `Order Details.csv` — позиції замовлень (сума, кількість, прибуток, категорія)
+- `Sales target.csv` — місячні цілі продажів за категоріями
+- `Sales_Model_PowerBI_Project.pbix` — модель і звіт
 
 ---
 **Інна Ткаченко** · [LinkedIn](https://www.linkedin.com/in/inna-tkachenko-3aba54b5/) · [GitHub](https://github.com/innaanalysts)

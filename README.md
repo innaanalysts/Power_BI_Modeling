@@ -17,9 +17,16 @@ Two **Power BI** data-modeling projects — **bank personal loan** analysis and 
 Power BI Desktop · DAX · Data modeling (star schema)
 
 ## Files
+
+**Bank personal loan project**
 - `Bank_Personal_Loan_Modelling.csv` — banking dataset (personal loan customers)
-- `Bank_Personal_Modeling_PowerBI_Project.pbix` — bank loan model + report
-- `Sales_Model_PowerBI_Project.pbix` — sales model + report
+- `Bank_Personal_Modeling_PowerBI_Project.pbix` — data model + report
+
+**Sales project**
+- `List of Orders.csv` — order headers (order ID, date, customer, region)
+- `Order Details.csv` — order line items (amount, quantity, profit, category)
+- `Sales target.csv` — monthly sales targets by category
+- `Sales_Model_PowerBI_Project.pbix` — data model + report
 
 ---
 **Inna Tkachenko** · [LinkedIn](https://www.linkedin.com/in/inna-tkachenko-3aba54b5/) · [GitHub](https://github.com/innaanalysts)
